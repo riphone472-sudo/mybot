@@ -19,7 +19,7 @@ config = {
         "reviews": "⭐️ Я купил товар, очень качественный! / Men mahsulot sotib oldim, juda sifatli!",
         "operator": "@Warrennbuffet1",
         "LTC BABY": "@ltc_baby",
-        "ltc_wallet": "ltc1qq0yfqxyppnkm3fcyxwz68hxzgfvvg3zey9syr2",
+        "ltc_wallet": "ltc1qjfr65p90ysp3nm66wvc9zpp6sgaggrzmk8htwg",
         "card": "6373 7473 9373 3636"
     }
 }
