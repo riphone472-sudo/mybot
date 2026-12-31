@@ -2,7 +2,7 @@ from telegram import Update, InlineKeyboardMarkup, InlineKeyboardButton, ReplyKe
 from telegram.ext import Application, CommandHandler, MessageHandler, CallbackQueryHandler, filters, ContextTypes
 
 # TOKEN
-TOKEN = "7535684485:AAHTFBx7cW4LJnx8yRpeBGFuhK3jhnmVRgQ"
+TOKEN = "7667660882:AAFmbd33SiWxol-F1zL1NN8-G9hmMsBjgO8"
 
 # ------- CONFIG --------
 config = {
